@@ -1,5 +1,5 @@
 name: SCA - pip-audit
-run-name: SCA - AB | ${{ github.event_name }} | ${{ github.ref_name }}
+run-name: SCA - EF | ${{ github.event_name }} | ${{ github.ref_name }}
 
 on:
   push:
@@ -12,7 +12,7 @@ permissions:
   contents: read
 
 env:
-  STUDENT_INITIALS: AB
+  STUDENT_INITIALS: EF
 
 jobs:
   audit:
